@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class 10 Attendance Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="auth-body">
+  <div class="auth">
+    <section class="auth-hero">
+      <div class="hero-inner">
+        <div class="logo-big">🎓</div>
+        <h1>Class 10<br>Attendance Portal</h1>
+        <p>Rozana hazri ka asaan aur saaf hisaab.</p>
+        <ul>
+          <li><span>👩‍🏫</span> Class Teacher rozana attendance lagata hai</li>
+          <li><span>👩‍💼</span> School ki Mam daily dekh sakti hain kaun aaya, kaun nahi</li>
+          <li><span>📊</span> Monthly report aur kam attendance ka alert</li>
+        </ul>
+      </div>
+      <i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
+    </section>
+
+    <section class="auth-panel">
+      <div class="card auth-card">
+        <div class="center muted" id="loadMsg">Load ho raha hai...</div>
+
+        <!-- FIRST TIME SETUP -->
+        <form id="setupForm" class="hidden">
+          <h2>👋 Pehli dafa setup</h2>
+          <p class="muted sub">Class Teacher ka account banayein. Baad mein aap students aur Mam add kar sakte hain.</p>
+          <div class="field"><label>Aapka Naam</label><input id="sName" required maxlength="60" placeholder="e.g. Sir Ahmed"></div>
+          <div class="field"><label>Username</label><input id="sUser" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_.]+" title="Sirf letters, numbers, _ aur ." autocomplete="username"></div>
+          <div class="row2">
+            <div class="field"><label>Password</label><input id="sPass" type="password" required minlength="6" autocomplete="new-password"></div>
+            <div class="field"><label>Dobara likhein</label><input id="sPass2" type="password" required minlength="6" autocomplete="new-password"></div>
+          </div>
+          <button class="btn primary block" type="submit">Account Banayein →</button>
+          <div class="err" id="sErr"></div>
+        </form>
+
+        <!-- LOGIN -->
+        <form id="loginForm" class="hidden">
+          <h2>🔐 Login</h2>
+          <p class="muted sub">Class Teacher aur Mam, dono yahin se login karein.</p>
+          <div class="field"><label>Username</label><input id="lUser" required autocomplete="username"></div>
+          <div class="field"><label>Password</label><input id="lPass" type="password" required autocomplete="current-password"></div>
+          <button class="btn primary block" type="submit">Login →</button>
+          <div class="err" id="lErr"></div>
+          <p class="muted small center" style="margin-top:18px">Username/password bhool gaye? Class Teacher se naya password banwa lein.</p>
+        </form>
+      </div>
+    </section>
+  </div>
+  <script src="./login.js"></script>
+</body>
+</html>

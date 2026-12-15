@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class 10 Attendance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="mtop">
+    <div class="brand"><span class="logo">🎓</span><b>Class 10 Portal</b></div>
+    <div>
+      <button class="icon-btn" id="pwBtn2" title="Password">🔑</button>
+      <button class="icon-btn" id="outBtn2" title="Logout">🚪</button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="side">
+      <div class="brand"><span class="logo">🎓</span><div><b>Class 10</b><small>Attendance Portal</small></div></div>
+      <nav id="nav"></nav>
+      <div class="side-foot">
+        <div class="me">
+          <div class="avatar" id="meAv"></div>
+          <div><b id="meName"></b><small id="meRole"></small></div>
+        </div>
+        <button class="side-link" id="pwBtn">🔑 Password badlein</button>
+        <button class="side-link" id="outBtn">🚪 Logout</button>
+      </div>
+    </aside>
+
+    <main class="content"><div id="view"></div></main>
+  </div>
+
+  <div id="toasts"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
